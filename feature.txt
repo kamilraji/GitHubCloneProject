@@ -1,1 +1,1 @@
-This is a new feature branch greeting
+Hello, this is a message from my feature branch
